@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aire</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/handtrackjs/dist/handtrack.min.js"></script>
+</head>
+
+<body>
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>Bem vindo(a) ao Aire</h1>
+            <p>O <strong>Aire</strong> lê seus gestos e transforma movimento em interação com sua pagina web.
+                Mova-se, explore e descubra uma nova forma de navegar.</p>
+                <p>Para uso do nosso serviço é nescessario baixar a nossa extensão <a href="https://drive.google.com/drive/folders/1SK1VsqkfQNnkWnZ1L29vzeWSTXXFSxMu?usp=sharing" target="_blank" rel="noopener noreferrer">Clique aqui</a></p>
+                <h2>Após baixar clique sobre o arquivo e descompacte. Abra uma janela do Google: clique em extensões -> Gerenciar extensões -> No canto superior direito ative o modo do desenvolvedor -> Clique em carregar sem compactação -> Escolha a pasta baixada.</h2>
+                <p>Abra algum site de sua escolha (Alguns podem não funcionar) e clique na extensão na barra de extensões.</p>
+                <h2>Caso a camera não abra:Vá na sua aba de extensões clique no sinal de quebra-cabeça, clique nos três pontinhos ao lado da extensão "Controle por Gestos", confira permissões da web e ative a camera.</h2>
+        </div>
+    </section>
+
+    <button class="float-btn" id="openModal">
+        Como usar?
+    </button>
+    <!-- modal -->
+     <div class="modal" id="gestureModal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">
+                &times;
+            </span>
+            <h2>Comandos por gestos.</h2>
+            <div class="card-container">
+                <div class="gesture-card">
+                    <img src="baixo.png" alt="gesto-1">
+                    <p><strong>mão aberta movimentando para baixo</strong>desce a pagina</p>
+                </div>
+                 <div class="gesture-card">
+                    <img src="cima.png" alt="gesto-2">
+                    <p><strong>mão aberta movimentando para cima</strong>sobe a pagina</p>
+                </div>
+            </div>
+        </div>
+     </div>
+     <video id="video" autoplay></video>
+     <div id="status">
+        inicializando...
+     </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
+
